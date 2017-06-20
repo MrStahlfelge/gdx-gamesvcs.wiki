@@ -1,3 +1,5 @@
+(work in progress!)
+
 [Google Play Games](https://developers.google.com/games/services/) is a games service primarily used on Android devices. It is a must-have for any Android-capable game.
 
 ## Overview
