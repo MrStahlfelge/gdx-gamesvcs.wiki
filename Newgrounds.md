@@ -50,3 +50,6 @@ If you don't provide a host name, calling the method for submitting events will 
 
 ## Working Example
 See the [demo app's Newgrounds branch](https://github.com/MrStahlfelge/gdx-gamesvcs-app/tree/feature/newgrounds) for a fully working example, and [try it at Newgrounds](http://www.newgrounds.com/projects/games/1110754/preview).
+
+## What work is undone?
+Newgrounds recommends to ping their service at least every 30 minutes to ensure the user's session is not closed after two hours of inactivity. If you have a game where it could happen that no call (submitting event, unlocking achievement or posting a score) to the API is performed in such a period of time, you have to ensure yourself to keep the user session open.
