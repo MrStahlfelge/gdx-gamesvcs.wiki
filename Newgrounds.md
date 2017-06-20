@@ -38,4 +38,5 @@ You can't give your own ids for newgrounds medals and scoreboards, but Newground
                     }
                 })
 
+## Working Example
 See the [demo app's Newgrounds branch](https://github.com/MrStahlfelge/gdx-gamesvcs-app/tree/feature/newgrounds) for a fully working example, and [try it at Newgrounds](http://www.newgrounds.com/projects/games/1110754/preview).
