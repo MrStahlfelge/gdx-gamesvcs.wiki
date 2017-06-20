@@ -1,7 +1,7 @@
 [GameJolt](http://gamejolt.com/) is a hosting service for indie games. You can publish your games for any platform.
 
 ## Overview
-GameJolt provides a very interesting game service API. Because the web site is not only hosting web browser based game, the API is based on REST web service calls and useable from any platform libGDX is supporting. Of course the game user needs an account from GameJolt, but the authentication process is kept very simple and some features even don't need the user to authenticate.
+GameJolt provides a very interesting game service API. Because the web site is not only hosting web browser based games, the API is based on REST web service calls and useable from any platform libGDX is supporting. Of course the game user needs an account from GameJolt, but the authentication process is kept very simple and some features even don't need the user to authenticate.
 
 GameJolt supports the following features:
 * Achievements (called Trophies)
