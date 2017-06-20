@@ -21,22 +21,32 @@ Include the Newgrounds.io implementation in your `build.gradle` for your HTML5 p
         compile "de.golfgl.gdxgamesvcs:gdx-gamesvcs-html-ngio:$gamsvcsVersion"
         compile "de.golfgl.gdxgamesvcs:gdx-gamesvcs-html-ngio:$gamsvcsVersion:sources"
 
-Now you can use `NgioClient` in your `HTMLLauncher` class. Don't forget to call `instantiate()` with your Newgrounds app id and the user's session id which is given to you via a GET-parameter in your Newgrounds-embedded iframe.
+Now you can use `NgioClient` in your `HTMLLauncher` class. Don't forget to call `initialize()` with your Newgrounds app id and the user's session id which is given to you via a GET-parameter in your Newgrounds-embedded iframe.
 
         gsClient.initialize(NG_APP_ID,
                 com.google.gwt.user.client.Window.Location.getParameter(NgioClient.NGIO_SESSIONID_PARAM),
                 null // Encryption not supported atm
-                )
+                );
 
+## Specific setup for posting scores and unlocking achievements
 You can't give your own ids for newgrounds medals and scoreboards, but Newgrounds generates an integer id for them. To map your service independant String ids to the Newground's ids, set a mapper to the client before submitting scores or unlocking achievements:
 
-           gsClient.setNgScoreboardMapper(new IGameServiceIdMapper<Integer>() {
+     gsClient.setNgScoreboardMapper(new IGameServiceIdMapper<Integer>() {
                     @Override
                     public Integer mapToGsId(String independantId) {
                         // your mapping here
                         return ngId;
                     }
-                })
+                });
+
+If you don't provide a mapper, calling the methods for posting scores or unlocking achievements will only write a log message.
+
+## Specific setup for submitting events
+In order to sumit events, you have to provide a "host id". Newgrounds' dashboard aggregates event calls by this host id and it is a mandatory parameter for the API call. Best is to set it right after initialization to the host name you are coming from:
+
+    gsClient.setEventHostId(com.google.gwt.user.client.Window.Location.getHostname());
+
+If you don't provide a host name, calling the method for submitting events will only write a log message.
 
 ## Working Example
 See the [demo app's Newgrounds branch](https://github.com/MrStahlfelge/gdx-gamesvcs-app/tree/feature/newgrounds) for a fully working example, and [try it at Newgrounds](http://www.newgrounds.com/projects/games/1110754/preview).
