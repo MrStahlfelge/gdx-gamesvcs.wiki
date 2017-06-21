@@ -44,9 +44,11 @@ If you don't provide a mapper, calling the methods for posting scores or unlocki
 ## Specific setup for submitting events
 In order to sumit events, you have to provide a "host id". Newgrounds' dashboard aggregates event calls by this host id and it is a mandatory parameter for the API call. Best is to set it right after initialization to the host name you are coming from:
 
-    gsClient.setEventHostId(com.google.gwt.user.client.Window.Location.getHostname());
+    gsClient.setEventHostId(com.google.gwt.user.client.Window.Location.getHostName());
 
 If you don't provide a host name, calling the method for submitting events will only write a log message.
+
+Submitting events does work for guests.
 
 ## Working Example
 See the [demo app's Newgrounds branch](https://github.com/MrStahlfelge/gdx-gamesvcs-app/tree/feature/newgrounds) for a fully working example, and [try it at Newgrounds](http://www.newgrounds.com/projects/games/1110754/preview).
