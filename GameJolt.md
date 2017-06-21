@@ -12,7 +12,7 @@ Events are not supported, but the cloud storage function is very flexible and it
 
 See https://gamejolt.com/api/doc/game for full API documentation
 
-## Configurate your GameJolt project
+## Configure your GameJolt project
 Sign up at GameJolt, create or edit your game project and go to "Game API". Add trophies and scoreboards as you wish. For initializing the API client, you need your game id and private key from the API settings tab.
 
 ## Usage in your libGDX project
@@ -57,15 +57,17 @@ You can't give your own ids for GameJolts trophies and scoreboards, but GameJolt
 
 If you don't provide a mapper, calling the methods for posting scores or unlocking achievements will only write a log message.
 
-## Specific setup for submitting events
-GameJolt does not support dedicated events, but you can set global (user-independant) data stores and update them. For enabling the client to do so, you need to call `setEventKeyPrefix` with a prefix string in your application. Also, you need to set the key manually the first time because the update call does not work when the key is not already set.
+### Enabling guest scores 
+GameJolt allows submitting scores from unauthenticated users on its scoreboards. You have to enable it in your Game API dashboard for the scoreboard, and you have to call `setGuestName()` for the `GameJoltClient` to sumbit scores with this name when not connected to a user session.
 
-By default, the implementation will not submit events but will only write a log message.
+## Specific setup for submitting events
+GameJolt does not support dedicated events, but you can set global (user-independant) data stores and update them. This works even when not connected to a user session. For enabling the client to submit "events", you need to call `setEventKeyPrefix` with a prefix string in your application. By default, the implementation will not submit events but will only write a log message.
+
+Also, you initialize the key manually the very first time because the update call does not work when the key is not already set. For doing so, there is a convinience method `initializeOrResetEventKey()` provided - but make sure not to call it in your published game!
 
 ## Working Example
 See the [demo app's GameJolt branch](https://github.com/MrStahlfelge/gdx-gamesvcs-app/tree/feature/gamejolt) for a fully working example, and [try it on GameJolt](http://gamejolt.com/games/gdx-gamesvcs-gj/263351).
 
 ## What work is undone?
 * Cloud save is supported by GameJolt, but not yet implemented in the API client.
-* GameJolt API supports calls for opening, pinging and closing the user's gaming session. This is not implemented in the API client, because [there are no advantages of doing so](http://gamejolt.com/api/doc/game/sessions) and it is not needed for the API calls to work.
-* GameJolt API supports submitting scores for guests, but this is not implemented by the API client. You can only submit scores for authenticated users.
+* No offline capabilities: `GameJoltClient` can be used on any platform, including Android. However, you should be aware that your calls to the API will fail when the device cannot connect to GameJolts server in that momemt. No exception is thrown, but in contrast to Google Play Games the submitted score/event/achievement will be lost if you don't resubmit it.
