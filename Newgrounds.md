@@ -48,7 +48,7 @@ In order to sumit events, you have to provide a "host id". Newgrounds' dashboard
 
 If you don't provide a host name, calling the method for submitting events will only write a log message.
 
-Submitting events does work for guests.
+Submitting events does work for guests, but the increment parameter is ignored.
 
 ## Working Example
 See the [demo app's Newgrounds branch](https://github.com/MrStahlfelge/gdx-gamesvcs-app/tree/feature/newgrounds) for a fully working example, and [try it at Newgrounds](http://www.newgrounds.com/projects/games/1110754/preview).
