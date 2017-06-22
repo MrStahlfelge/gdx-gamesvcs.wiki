@@ -30,11 +30,13 @@ If you want to use the GameJolt API in an Android app, you need to declare Inter
 
 Now you can use `GameJoltClient`. Don't forget to call `initialize()` with your GameJolt app id and private key.
 
-    gsClient.initialize(GdxGameSvcsApp.GAMEJOLT_APP_ID, GdxGameSvcsApp.GAMEJOLT_PRIVATE_KEY);
+    gsClient.initialize(GdxGameSvcsApp.GAMEJOLT_APP_ID, 
+                        GdxGameSvcsApp.GAMEJOLT_PRIVATE_KEY);
 
 To connect to GameJolt, you must provide the GameJolt username and the user's current token. On some platforms you will need to ask the user to enter it, however, when the HTML5 game is started in an iframe on GameJolt you will get this information as a parameter. So you can use the following code in your HTMLLauncher:
 
-    gsClient.setUserName(com.google.gwt.user.client.Window.Location.getParameter(GameJoltClient.GJ_USERNAME_PARAM));
+    gsClient.setUserName(com.google.gwt.user.client.Window.Location.
+                getParameter(GameJoltClient.GJ_USERNAME_PARAM));
     gsClient.setUserToken(com.google.gwt.user.client.Window.Location.
                 getParameter(GameJoltClient.GJ_USERTOKEN_PARAM));
 
