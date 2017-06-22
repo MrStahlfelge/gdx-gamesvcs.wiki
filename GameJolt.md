@@ -18,11 +18,11 @@ Sign up at GameJolt, create or edit your game project and go to "Game API". Add 
 ## Usage in your libGDX project
 Include the GameJolt implementation in your `build.gradle` for your project. You can include it in your core project if you want to use GameJolt on every platform, or just in the needed subproject.
 
-        compile "de.golfgl.gdxgamesvcs:gdx-gamesvcs-html-ngio:$gamsvcsVersion"
+        compile "de.golfgl.gdxgamesvcs:gdx-gamesvcs-core-gamejolt:$gamsvcsVersion"
 
 If you want to use the GameJolt API in your HTML5 project, you also need the following dependency:
 
-        compile "de.golfgl.gdxgamesvcs:gdx-gamesvcs-html-ngio:$gamsvcsVersion:sources"
+        compile "de.golfgl.gdxgamesvcs:gdx-gamesvcs-core-gamejolt:$gamsvcsVersion:sources"
 
 If you want to use the GameJolt API in an Android app, you need to declare Internet access in your AndroidManifest.xml:
 
