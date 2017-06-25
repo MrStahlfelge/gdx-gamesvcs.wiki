@@ -1,0 +1,32 @@
+[Kongregate](http://www.kongregate.com/) is a game page for serving Flash and HTML5 games and by that capable to distribute libGDX GWT games.
+
+## Overview
+Kongregate provides a working JS library for accessing its API. So the KongClient is very lightweight.
+
+Kongregate API supports the following features:
+* Leaderboards (called Scoreboards)
+* Events
+
+Kongregate grants achievements to users - they are called badges -, but you are not allowed to define them yourself. If your game is a chosen one, Kongregate Team will define badges for it basing on your events.
+
+## Configure your Kongregate game
+You define the events and scoreboards via its "Statistics" page. Add /statistics to your game url and go on.
+
+See also: http://docs.kongregate.com/docs/concepts-statistics
+
+## Usage in your libGDX project
+Include the Kongregate implementation in your `build.gradle` for your HTML5 project:
+
+        compile "de.golfgl.gdxgamesvcs:gdx-gamesvcs-html-kong:$gamsvcsVersion"
+        compile "de.golfgl.gdxgamesvcs:gdx-gamesvcs-html-kong:$gamsvcsVersion:sources"
+
+Add Kongregates library to your webapp/index.html:
+
+       <script src='https://cdn1.kongregate.com/javascripts/kongregate_api.js'></script>
+
+Now you can use `KongClient` in your `HTMLLauncher` class. You don't need any initialization, Kongregate's JS library does it all.
+
+## What work is undone?
+* getPlayerDisplayName not implemented, but information provided by Kong lib
+* Callbacks for gsConnect/gsDisconnect not implemented, but callbacks are provided by Kong lib
+* Several other TODOs (see `KongClient.java`)
