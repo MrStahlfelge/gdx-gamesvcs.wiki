@@ -4,10 +4,10 @@
 Kongregate provides a working JS library for accessing its API. So the KongClient is very lightweight.
 
 Kongregate API supports the following features:
-* Leaderboards (called Scoreboards)
-* Events
+* Leaderboards (called Highscore)
+* Events (called Statistics)
 
-Kongregate grants achievements to users - they are called badges -, but you are not allowed to define them yourself. If your game is a chosen one, Kongregate Team will define badges for it basing on your events.
+Kongregate grants achievements to users - they are called badges -, but you are not allowed to define them yourself. If your game is a chosen one, Kongregate Team will define badges for it basing on your events. Best approach is to define statistics for your achievements, and for that `KongClient` calls submitEvent with value 1 when you call`unlockAchievement()`.
 
 ## Configure your Kongregate game
 You define the events and scoreboards via its "Statistics" page. Add /statistics to your game url and go on.
@@ -28,5 +28,5 @@ Now you can use `KongClient` in your `HTMLLauncher` class. You don't need any in
 
 ## What work is undone?
 * getPlayerDisplayName not implemented, but information provided by Kong lib
-* Callbacks for gsConnect/gsDisconnect not implemented, but callbacks are provided by Kong lib
+* Callback for Kongregate login and show registration box not implemented
 * Several other TODOs (see `KongClient.java`)
