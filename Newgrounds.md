@@ -8,7 +8,7 @@ Newgrounds API supports the following features:
 * Leaderboards (called Scoreboards)
 * Events
 
-**Please note that at least for me the Newgrounds.io API is unreliable and often returns a "You have made too many calls" response.** I'm interested in your experiences.
+**Please note that at least for me the Newgrounds.io service is unreliable and often returns a "You have made too many calls" response.** I'm interested in your experiences.
 
 ## Configurate your Newgrounds project
 Sign up at Newgrounds, create or edit your game project and go to "API Tools". Acitvate the API tools and then enable NGIO API. Disable encryption - it is used for avoiding tampering, but not supported by gdx-gamesvcs-ngio at the moment.
