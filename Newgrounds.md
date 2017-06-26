@@ -10,7 +10,7 @@ Newgrounds API supports the following features:
 
 **Please note that at least for me the Newgrounds.io service is unreliable and often returns a "You have made too many calls" response.** I'm interested in your experiences.
 
-## Configurate your Newgrounds project
+## Configure your Newgrounds project
 Sign up at Newgrounds, create or edit your game project and go to "API Tools". Acitvate the API tools and then enable NGIO API. Disable encryption - it is used for avoiding tampering, but not supported by gdx-gamesvcs-ngio at the moment.
 
 Add achievements, leaderboards and events as you wish.
@@ -50,7 +50,7 @@ In order to sumit events, you have to provide a "host id". Newgrounds' dashboard
 
 If you don't provide a host name, calling the method for submitting events will only write a log message.
 
-Submitting events does work for guests, but the increment parameter is ignored.
+The increment parameter is ignored, but submitting events does work for guests. It is expicitely encouraged by Newgrounds to use it even when your game is not hosted on Newgrounds' servers, so this is an interesting possibility to track usage on hosting sites that doesn't provide an own games service.
 
 ## Working Example
 See the [demo app's Newgrounds branch](https://github.com/MrStahlfelge/gdx-gamesvcs-app/tree/feature/newgrounds) for a fully working example, and [try it at Newgrounds](http://www.newgrounds.com/projects/games/1110754/preview).
