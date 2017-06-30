@@ -13,7 +13,7 @@ Google Play Games supports the following features:
 ## Configure your Play Games project
 Configure the project like expained in step 2 of [Google's Getting started](https://developers.google.com/games/services/android/quickstart) tutorial.
 
-Note that you should link two applications in step 2.3: Your game with your signing certificate, and your game (debug) with your debug certificate. Otherwise, you won't be able to test GPGS in your debug application.
+Note that you should link two applications in step 2.3: "My game" with your signing certificate, and "My game (debug)" with your debug certificate. Otherwise, you won't be able to test GPGS in your debug application.
 
 ## Usage in your libGDX project.
 
