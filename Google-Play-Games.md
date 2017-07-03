@@ -69,4 +69,4 @@ However, I would not recommend to do so. Your game should call the interface met
 See [sample app's Gpgs branch](https://github.com/MrStahlfelge/gdx-gamesvcs-app/tree/feature/gpgs) for a full example.
 
 ## Cloud save
-gdx-gamesvcs-gpgs implementation supports the usage of Google Play Games' powerful cloud save and sync feature. Just call `loadGameState()` and `saveGameState()`.
+gdx-gamesvcs-gpgs implementation supports the usage of Google Play Games' powerful cloud save and sync feature. Just call `loadGameState()` and `saveGameState()`. Please note that you have to enable this feature both in Google's Developer Console and when calling the `initialize` method of `GpgsClient`.
