@@ -15,7 +15,7 @@ Configure the project like expained in step 2 of [Google's Getting started](http
 
 Note that you should link two applications in step 2.3: "My game" with your signing certificate, and "My game (debug)" with your debug certificate. Otherwise, you won't be able to test GPGS in your debug application.
 
-## Usage in your libGDX project.
+## Usage in your libGDX project
 
 Add the dependency to your Android project:
 
@@ -47,4 +47,26 @@ Don't forget to inform the gpgsClient about activity callbacks. Add the followin
         gpgsClient.onGpgsActivityResult(requestCode, resultCode, data);
     }
 
-(work in progress!)
+## Set up mapping when submitting events, scores or unlocking achievements
+Unlike implementing API clients for Gamejolt or Newgrounds, GpgsClient does not need a specific setup for submitting events, scores and achievements to the service: You can just call the methods with the the Play Games IDs:
+
+    gpgsClient.unlockAchievement("CgkIu46Sr-8fEAIQAw");
+
+However, I would not recommend to do so. Your game should call the interface method with a game service independant string constant for each event, leaderboard and achievement. Of course, your own constant will not work with the Play Games service. You can override the methods in your Android project to perform a mapping to the Play Games IDs:
+
+        this.gpgsClient = new GpgsClient() {
+            @Override
+            public void showLeaderboards(String leaderBoardId) throws GameServiceException {
+                super.showLeaderboards(GpgsMappers.mapToGpgsLeaderboard(leaderBoardId));
+            }
+
+            @Override
+            public boolean submitToLeaderboard(String leaderboardId, long score, String tag) {
+                return super.submitToLeaderboard(GpgsMappers.mapToGpgsLeaderboard(leaderboardId), score, tag);
+            }
+        }.initialize(this, false);
+
+See [sample app's Gpgs branch](https://github.com/MrStahlfelge/gdx-gamesvcs-app/tree/feature/gpgs) for a full example.
+
+## Cloud save
+gdx-gamesvcs-gpgs implementation supports the usage of Google Play Games' powerful cloud save and sync feature. Just call `loadGameState()` and `saveGameState()`.
