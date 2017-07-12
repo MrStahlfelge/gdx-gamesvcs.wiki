@@ -65,11 +65,11 @@ GameJolt allows submitting scores from unauthenticated users on its scoreboards.
 ## Specific setup for submitting events
 GameJolt does not support dedicated events, but you can set global (user-independant) data stores and update them. This works even when not connected to a user session. For enabling the client to submit "events", you need to call `setEventKeyPrefix` with a prefix string in your application. By default, the implementation will not submit events but will only write a log message.
 
-Also, you initialize the key manually the very first time because the update call does not work when the key is not already set. For doing so, there is a convinience method `initializeOrResetEventKey()` provided - but make sure not to call it in your published game!
+Also, you have to initialize the key manually the very first time because the update call does not work when the key is not already set. For doing so, there is a convinience method `GameJoltClient.initializeOrResetEventKey()` provided - but make sure not to call it in your published game!
 
 ## Working Example
-See the [demo app's GameJolt branch](https://github.com/MrStahlfelge/gdx-gamesvcs-app/tree/feature/gamejolt) for a fully working example, and [try it on GameJolt](http://gamejolt.com/games/gdx-gamesvcs-gj/263351).
+See the [demo app's GameJolt branch](https://github.com/MrStahlfelge/gdx-gamesvcs-app/tree/feature/gamejolt) for an example, and [try it on GameJolt](http://gamejolt.com/games/gdx-gamesvcs-gj/263351).
 
 ## What work is undone?
 * Cloud save is supported by GameJolt, but not yet implemented in the API client.
-* No offline capabilities: `GameJoltClient` can be used on any platform, including Android. However, you should be aware that your calls to the API will fail when the device cannot connect to GameJolts server in that moment. No exception is thrown, but in contrast to Google Play Games the submitted score/event/achievement will be lost if you don't resubmit it.
+* No offline capabilities: `GameJoltClient` can be used on any platform, including Android. However, you should be aware that your calls to the API will fail when the device cannot connect to GameJolts server in that moment. No exception is thrown, but in contrast to Google Play Games the submitted score/event/unlock trophy will not be queued but lost.
