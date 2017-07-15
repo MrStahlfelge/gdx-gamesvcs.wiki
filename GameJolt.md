@@ -72,4 +72,4 @@ See the [demo app's GameJolt branch](https://github.com/MrStahlfelge/gdx-gamesvc
 
 ## What work is undone?
 * Cloud save is supported by GameJolt, but not yet implemented in the API client.
-* No offline capabilities: `GameJoltClient` can be used on any platform, including Android. However, you should be aware that your calls to the API will fail when the device cannot connect to GameJolts server in that moment. No exception is thrown, but in contrast to Google Play Games the submitted score/event/unlock trophy will not be queued but lost.
+* No bad connection/offline capabilities: `GameJoltClient` can be used on any platform, including Android. However, you should be aware that your calls to the API will fail when the device cannot connect to GameJolts server in that moment. No exception is thrown, but in contrast to Google Play Games the submitted score/event/unlock trophy will not be queued but lost. Also, an open session will be closed by gameJolts servers and not opened again.
