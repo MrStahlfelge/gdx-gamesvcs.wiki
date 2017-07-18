@@ -28,4 +28,3 @@ Now you can use `KongClient` in your `HTMLLauncher` class. You don't need any in
 
 ## What work is undone?
 * Callback for Kongregate login and show registration box not implemented
-* Several other TODOs (see `KongClient.java`)
