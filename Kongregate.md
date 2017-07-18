@@ -20,7 +20,7 @@ Include the Kongregate implementation in your `build.gradle` for your HTML5 proj
         compile "de.golfgl.gdxgamesvcs:gdx-gamesvcs-html-kong:$gamsvcsVersion"
         compile "de.golfgl.gdxgamesvcs:gdx-gamesvcs-html-kong:$gamsvcsVersion:sources"
 
-Add Kongregates library to your webapp/index.html:
+Add Kongregate's JS library to your webapp/index.html:
 
        <script src='https://cdn1.kongregate.com/javascripts/kongregate_api.js'></script>
 
