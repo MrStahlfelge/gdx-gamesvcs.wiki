@@ -27,4 +27,4 @@ Add Kongregate's JS library to your webapp/index.html:
 Now you can use `KongClient` in your `HTMLLauncher` class. You don't need any initialization, Kongregate's JS library does it all.
 
 ## What work is undone?
-* Callback for Kongregate login and show registration box not implemented
+* Callback for Kongregate login/logout not implemented, `gsConnected()` and `gsDisconnected()` won't be called.
