@@ -26,5 +26,7 @@ Add Kongregate's JS library to your webapp/index.html:
 
 Now you can use `KongClient` in your `HTMLLauncher` class. You don't need any specific Kongregate initialization, Kongregate's JS library does this all for you.
 
+Because Kongregate lets you define the statistic IDs yourself, you even don't need to define a mapping for calling `unlockAchievement()`, `submitToLeaderboard()` and `submitEvent()`.
+
 ## What work is undone?
 * Callback for Kongregate login/logout not implemented, `gsConnected()` and `gsDisconnected()` won't be called.
