@@ -9,16 +9,14 @@ Amazon GameCircle supports the following features:
 * Cloud save
 
 ## Configure your GameCircle project
-According to Amazon's documentation.
+According to [Amazon's documentation](https://developer.amazon.com/public/apis/engage/gamecircle/docs/create-a-gamecircle-configuration).
 
 ## Usage in your libGDX project
 Add the dependency to your Android project:
 
     compile "de.golfgl.gdxgamesvcs:gdx-gamesvcs-android-amazongc:$gamsvcsVersion"
 
-Add the following lines to your AndroidManifest.xml and insert the following lines:
-
-    (here comes much)
+Add the following lines to your AndroidManifest.xml and insert the lines that are stated in Step 3 of [Amazon's documentation how to initialize GameCircle](https://developer.amazon.com/public/apis/engage/gamecircle/docs/initialize-android) (don't forget to replace YOUR_PACKAGE_NAME_HERE!). The other steps are not necessary, they are covered by the dependency you've already added.
 
 Place api_key.txt from GameCircle configuration in android/assets folder.
 
