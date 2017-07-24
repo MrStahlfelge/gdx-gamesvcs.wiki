@@ -24,8 +24,8 @@ Change your `AndroidLauncher` to use the `GameCircleClient` and initialize it:
 
         GdxGame game = new GdxGameSvcsApp();
         GameCircleClient gameCircleClient = new GameCircleClient();
-        gameCircleClient.intialize(this).setAchievementsEnabled(true)
-                .setLeaderboardsEnabled(true);
+        gameCircleClient.setAchievementsEnabled(true).setLeaderboardsEnabled(true);
+        gameCircleClient.intialize(this);
         game.gsClient = gameCircleClient;
         initialize(game, config);
 
