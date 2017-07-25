@@ -18,7 +18,7 @@ Add the dependency to your Android project:
 
 Add the following lines to your AndroidManifest.xml and insert the lines that are stated in Step 3 of [Amazon's documentation how to initialize GameCircle](https://developer.amazon.com/public/apis/engage/gamecircle/docs/initialize-android) (don't forget to replace YOUR_PACKAGE_NAME_HERE!). The other steps are not necessary, they are covered by the dependency you've already added.
 
-Place api_key.txt from GameCircle configuration in android/assets folder.
+Place api_key.txt from GameCircle configuration in android/assets folder. **Please note: ** Unfortunately, api_key.txt for your debug key is different from the one for your release certificate.
 
 Change your `AndroidLauncher` to use the `GameCircleClient` and initialize it:
 
