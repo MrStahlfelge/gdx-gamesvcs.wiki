@@ -31,5 +31,8 @@ Change your `AndroidLauncher` to use the `GameCircleClient` and initialize it:
 
 See [sample app's Amazon branch](https://github.com/MrStahlfelge/gdx-gamesvcs-app/tree/feature/amazongc) for a full example.
 
-## Work undone
-* Cloud save is supported by GameCircle, but not yet implemented
+## Cloud save
+gdx-gamesvcs-gpgs implementation supports the usage of Whispersync, Amazon's cloud storage and sync feature. Just call `loadGameState()` and `saveGameState()`. Please note that you have to enable this feature by calling `setWhisperSyncEnabled` before calling the `initialize` method of `GameCircleClient`.
+
+## Notes
+Please be aware that `gsClientConnected()` is called after a successful initialization of GameCircle, but `getPlayerDisplayName()` may still return `null` until the asynchronous response on the request for the player's data arrives. When this data is present, `gsClientConnected()` is called a second time.
