@@ -22,8 +22,8 @@ See also: http://www.newgrounds.io/get-started/
 ## Usage in your libGDX project
 Include the Newgrounds.io implementation in your `build.gradle` for your HTML5 project:
 
-        compile "de.golfgl.gdxgamesvcs:gdx-gamesvcs-html-ngio:$gamsvcsVersion"
-        compile "de.golfgl.gdxgamesvcs:gdx-gamesvcs-html-ngio:$gamsvcsVersion:sources"
+        compile "de.golfgl.gdxgamesvcs:gdx-gamesvcs-html-ngio:$gamesvcsVersion"
+        compile "de.golfgl.gdxgamesvcs:gdx-gamesvcs-html-ngio:$gamesvcsVersion:sources"
 
 Now you can use `NgioClient` in your `HTMLLauncher` class. Don't forget to call `initialize()` with your Newgrounds app id and the user's session id which is given to you via a GET-parameter in your Newgrounds-embedded iframe.
 
