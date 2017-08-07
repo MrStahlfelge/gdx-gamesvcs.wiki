@@ -19,7 +19,7 @@ Note that you should link two applications in step 2.3: "My game" with your sign
 
 Add the dependency to your Android project:
 
-    compile "de.golfgl.gdxgamesvcs:gdx-gamesvcs-android-gpgs:$gamsvcsVersion"
+    compile "de.golfgl.gdxgamesvcs:gdx-gamesvcs-android-gpgs:$gamesvcsVersion"
 
 Note that this dependency declares dependency to play services libraries. You can override the version with Gradle project properties, if needed.
 
