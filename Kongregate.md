@@ -17,8 +17,8 @@ See also: http://docs.kongregate.com/docs/concepts-statistics
 ## Usage in your libGDX project
 Include the Kongregate implementation in your `build.gradle` for your HTML5 project:
 
-        compile "de.golfgl.gdxgamesvcs:gdx-gamesvcs-html-kong:$gamsvcsVersion"
-        compile "de.golfgl.gdxgamesvcs:gdx-gamesvcs-html-kong:$gamsvcsVersion:sources"
+        compile "de.golfgl.gdxgamesvcs:gdx-gamesvcs-html-kong:$gamesvcsVersion"
+        compile "de.golfgl.gdxgamesvcs:gdx-gamesvcs-html-kong:$gamesvcsVersion:sources"
 
 Add Kongregate's JS library to your webapp/index.html:
 
