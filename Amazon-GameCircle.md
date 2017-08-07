@@ -14,7 +14,7 @@ According to [Amazon's documentation](https://developer.amazon.com/public/apis/e
 ## Usage in your libGDX project
 Add the dependency to your Android project:
 
-    compile "de.golfgl.gdxgamesvcs:gdx-gamesvcs-android-amazongc:$gamsvcsVersion"
+    compile "de.golfgl.gdxgamesvcs:gdx-gamesvcs-android-amazongc:$gamesvcsVersion"
 
 You have to use at least gdx-gamesvcs v0.1.1.
 
