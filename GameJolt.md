@@ -22,7 +22,7 @@ Include the GameJolt implementation in your `build.gradle` for your project. You
 
 If you want to use the GameJolt API in your HTML5 project, you also need the following dependency:
 
-    compile "de.golfgl.gdxgamesvcs:gdx-gamesvcs-core-gamejolt:$gamsvcsVersion:sources"
+    compile "de.golfgl.gdxgamesvcs:gdx-gamesvcs-core-gamejolt:$gamesvcsVersion:sources"
 
 If you want to use the GameJolt API in an Android app, you need to declare Internet access in your AndroidManifest.xml:
 
