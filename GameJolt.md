@@ -49,13 +49,14 @@ If you manage to get that working, please feed it back to me.
 ## Specific setup for posting scores and unlocking achievements
 You can't give your own ids for GameJolts trophies and scoreboards, but GameJolt generates an integer id for them. To map your service independant String ids to the GameJolt's ids, set a mapper to the client before submitting scores or unlocking achievements:
 
-     gsClient.setNgScoreboardMapper(new IGameServiceIdMapper<Integer>() {
+     gsClient.setGjScoreboardMapper(new IGameServiceIdMapper<Integer>() {
                     @Override
                     public Integer mapToGsId(String independantId) {
                         // your mapping here
                         return ngId;
                     }
-                });
+                })
+             .setGjTrophyMapper(...);
 
 If you don't provide a mapper, calling the methods for posting scores or unlocking achievements will only write a log message.
 
