@@ -12,8 +12,10 @@ This table gives you a quick overview which features the different game services
 | **Game Circle** | yes   | yes      | yes    | no     | yes   |
 |  - Android      | yes   | yes      | yes    |        | yes   |
 | **Game Jolt**   | yes   | no       | yes*   | (yes)  | yes   |
-|  - Core         | yes   |          | yes    | (yes)  | no    |
-| **Kongregrate** | (yes) | (yes)    | yes    | (yes)  | no    |
-|  - HTML         | (yes) | (yes)    | yes    | (yes)  |       |
+|  - Core         | yes   |          | yes*   | (yes)  | no    |
+| **Kongregrate** | (yes) | (yes)    | yes    | (yes*) | no    |
+|  - HTML         | (yes) | (yes)    | yes    | (yes*) |       |
 
-* with guest scoring
+Remarks:
+* GameJolt leaderboards allow guest scoring
+* Kongregate events are not accessible for analytics
