@@ -23,7 +23,7 @@ Change your `DesktopLauncher` to use GpgsClient:
         new LwjglApplication(new GdxGameSvcsApp() {
             @Override
             public void create() {
-                gsClient = new GpgsClient().initialize("gdx-gamesvcs-desktop-gpgs",
+                gsClient = new GpgsClient().initialize("YourAppName",
                         Gdx.files.internal("gpgs-client_secret.json"));
                 super.create();
             }
