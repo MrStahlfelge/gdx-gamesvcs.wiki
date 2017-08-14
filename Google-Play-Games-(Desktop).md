@@ -6,7 +6,7 @@ Google Play Games is not only available for Android, it is possible to use it wi
 
 Please note that implementation is available with release 0.2.0 and above.
 
-More information about security consideration and how authentication works can be found in [official google documentation](https://developers.google.com/identity/protocols/OAuth2##installed).
+More information about security consideration and how authentication works can be found in [official google documentation](https://developers.google.com/identity/protocols/OAuth2#installed).
 
 ## Configure your Play Games project
 Configuration according to Android article is presumed.
