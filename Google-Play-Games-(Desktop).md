@@ -1,4 +1,4 @@
-Please see [Google Play Games](https://github.com/MrStahlfelge/gdx-gamesvcs/wiki/Google-Play-Games) wiki article for overview. This article describes differences for desktop implementation. 
+Please see [Google Play Games](https://github.com/MrStahlfelge/gdx-gamesvcs/wiki/Google-Play-Games) wiki article for an overview. This article describes the differences to use GPGS in your desktop project. 
 
 ## Overview
 
