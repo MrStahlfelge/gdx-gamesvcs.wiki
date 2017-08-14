@@ -9,6 +9,7 @@ This table gives you a quick overview which features the different game services
 | --------------- |:-----:|---------:|-------:| ------:|------:|
 | **Play Games**  | yes   | yes      | yes    | yes    | yes   |
 |  - Android      | yes   | yes      | yes    | yes    | yes   |
+|  - Desktop      | yes   | yes      | yes    | no     | yes   |
 | **Game Circle** | yes   | yes      | yes    | no     | yes   |
 |  - Android      | yes   | yes      | yes    |        | yes   |
 | **Game Jolt**   | yes   | no       | yes*   | (yes)  | yes   |
