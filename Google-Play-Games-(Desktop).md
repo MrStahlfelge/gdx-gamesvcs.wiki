@@ -1,6 +1,35 @@
-Please see [Google Play Games](https://github.com/MrStahlfelge/gdx-gamesvcs/wiki/Google-Play-Games) wiki article for overview. This article describes the desktop implementation. 
+Please see [Google Play Games](https://github.com/MrStahlfelge/gdx-gamesvcs/wiki/Google-Play-Games) wiki article for overview. This article describes differences for desktop implementation. 
 
-Google Play Games is not only available for Android, it is possible to be used with a REST API. While GPGS is mainly used on Android, its usage outside the mobile world is not widespread. We are proud that gdx-gamesvcs provides a desktop implementation for using GPGS in your desktop clients. 
+## Overview
+
+Google Play Games is not only available for Android, it is possible to be used with a REST API. While GPGS is mainly used on Android, its usage outside the mobile world is not widespread. We are proud that gdx-gamesvcs provides a desktop implementation for using GPGS in your desktop clients, so you can give your user platform-independant cloud save, achievmeents and leaderboards experience.
 
 Please note that implementation is available with release 0.2.0 and above.
 
+## Configure your Play Games project
+Configuration according to Android article is presumed.
+
+For desktop-gpgs, it is needed to add a linked app of type "Other platform" in GPGS developer console. Google generates an oauth id and a secret client key, downloadable as a json file.
+
+## Usage in your libGDX project
+Add the dependency to your Desktop project:
+
+    compile "de.golfgl.gdxgamesvcs:gdx-gamesvcs-desktop-gpgs:$gamesvcsVersion"
+
+Place the secret client json file in your assets folder.
+
+Change your `DesktopLauncher` to use GpgsClient:
+
+        new LwjglApplication(new GdxGameSvcsApp() {
+            @Override
+            public void create() {
+                gsClient = new GpgsClient().initialize("gdx-gamesvcs-desktop-gpgs",
+                        Gdx.files.internal("gpgs-client_secret.json"));
+                super.create();
+            }
+        }, config);
+
+Set up mapping according to Android GPGS documentation.
+
+## What work is undone?
+desktop-gpgs does not support submitting events in current state.
