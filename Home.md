@@ -18,15 +18,21 @@ This table gives you a quick overview which features the different game services
 |  - HTML         | yes   | yes      | yes    | yes    |       |
 
 Remarks:
+
 [1] allows guest scoring
+
 [2] not fetchable 
+
 [3] not fetchable without authenticated user session
+
 [4] not accessible for analytics
 
 ## Versioning
 
 Current working versions: 0.2.0-SNAPSHOT, 0.1.2-SNAPSHOT
+
 Current stable version: 0.1.1
 
 Versioning of this lib follow 0.version.patch
+
 Version number is incremented if core behaviour or interface changes, patch version is incremented for bug fixes or minor enhancements that does not affect usage.
