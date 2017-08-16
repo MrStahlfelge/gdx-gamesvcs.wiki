@@ -29,4 +29,4 @@ Now you can use `KongClient` in your `HTMLLauncher` class. You don't need any sp
 Because Kongregate lets you define the statistic IDs yourself, you even don't need to define a mapping for calling `unlockAchievement()`, `submitToLeaderboard()` and `submitEvent()`.
 
 ## What work is undone?
-* Callback for Kongregate login/logout not implemented, `gsConnected()` and `gsDisconnected()` won't be called.
+Check the [open issues for Kongregate](https://github.com/MrStahlfelge/gdx-gamesvcs/issues?q=is%3Aopen+is%3Aissue+label%3Akongregate)
