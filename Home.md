@@ -5,21 +5,23 @@ See the pages for the game services for the documentation how to integrate them 
 ## Feature overview
 This table gives you a quick overview which features the different game services provide and which are supported by this library's implementations. See the wiki pages for the game services for more information.
 
-| Game service    | Ach.  | incr. A. | Leader | Events | Cloud |
+| Game service    | Ach.  | incr. A. | Leader | Events | Data  |
 | --------------- |:-----:|---------:|-------:| ------:|------:|
 | **Play Games**  | yes   | yes      | yes[3] | yes    | yes   |
 |  - Android      | yes   | yes      | yes[3] | yes    | yes   |
 |  - Desktop      | yes   | yes      | yes[3] | no     | yes   |
 | **Game Circle** | yes   | yes      | yes[3] | no     | yes   |
 |  - Android      | yes   | yes      | yes[3] |        | yes   |
-| **Game Jolt**   | yes   | no       | yes[1] | (yes)  | yes   |
-|  - Core         | yes   |          | yes[1] | (yes)  | no    |
+| **Game Jolt**   | yes   | no       | yes[1] | yes[1] | yes   |
+|  - Core         | yes   |          | yes[1] | yes[1] | no    |
 | **Kongregrate** | yes[2]| yes[2]   | yes    | yes[3] | no    |
 |  - HTML         | yes   | yes      | yes    | yes    |       |
+| **Newgrounds**  | yes   | no       | yes    | yes[1] | no    |
+|  - HTML         | yes   |          | yes    | yes[1] |       |
 
 Remarks:
 
-[1] allows guest scoring
+[1] allows submitting without user session
 
 [2] not fetchable 
 
