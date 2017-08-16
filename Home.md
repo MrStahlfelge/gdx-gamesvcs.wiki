@@ -35,4 +35,4 @@ Current stable version: 0.1.1
 
 Versioning of this lib follow 0.version.patch
 
-Version number is incremented if core behaviour or interface changes, patch version is incremented for bug fixes or minor enhancements that does not affect usage.
+Version number is incremented if core behaviour or interface changes, patch version is incremented for bug fixes or minor enhancements that do not affect the usage of the lib.
