@@ -9,11 +9,11 @@ This table gives you a quick overview which features the different game services
 | --------------- |:-----:|---------:|-------:| ------:|------:|
 | **Play Games**  | yes   | yes      | yes[3] | yes    | yes   |
 |  - Android      | yes   | yes      | yes[3] | yes    | yes   |
-|  - Desktop      | yes   | yes      | yes[3] | no     | yes   |
+|  - Desktop[5]   | yes   | yes      | yes[3] | no     | yes   |
 | **Game Circle** | yes   | yes      | yes[3] | no     | yes   |
 |  - Android      | yes   | yes      | yes[3] |        | yes   |
 | **Game Jolt**   | yes   | no       | yes[1] | yes[1] | yes   |
-|  - Core         | yes   |          | yes[1] | yes[1] | no    |
+|  - Core         | yes   |          | yes[1] | yes[1] | yes[5]|
 | **Kongregrate** | yes[2]| yes[2]   | yes    | yes[3] | no    |
 |  - HTML         | yes   | yes      | yes    | yes    |       |
 | **Newgrounds**  | yes   | no       | yes    | yes[1] | no    |
@@ -28,6 +28,8 @@ Remarks:
 [3] not fetchable without authenticated user session
 
 [4] not accessible for analytics
+
+[5] not available before gdx-gamesvcs v0.2
 
 ## Versioning
 
