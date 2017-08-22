@@ -15,7 +15,7 @@ This table gives you a quick overview which features the different game services
 | **Game Jolt**   | yes   | no       | yes[1] | yes[1] | yes   |
 |  - Core         | yes   |          | yes[1] | yes[1] | yes[5]|
 | **Kongregrate** | yes[2]| yes[2]   | yes    | yes[4] | no    |
-|  - HTML         | yes   | yes      | yes    | yes    |       |
+|  - HTML         | yes   | yes      | yes[2] | yes    |       |
 | **Newgrounds**  | yes   | no       | yes    | yes[1] | no    |
 |  - HTML         | yes   |          | yes    | yes[1] |       |
 
