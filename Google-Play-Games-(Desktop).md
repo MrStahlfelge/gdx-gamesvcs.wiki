@@ -4,9 +4,9 @@ Please see [Google Play Games](https://github.com/MrStahlfelge/gdx-gamesvcs/wiki
 
 Google Play Games is not only available for Android, it is possible to use it with a REST API. While GPGS is mainly used on Android, its usage outside the mobile world is not widespread. We are proud that gdx-gamesvcs provides a desktop implementation for using GPGS in your desktop clients, so you can give your user platform-independant cloud save, achievements and leaderboards experience. Not provided by this implementation, it is even possible to provide platform-independant multiplayer games.
 
-Please note that implementation is available with release 0.2.0 and above.
+**Please note that implementation is only available with release 0.2.0 and above.**
 
-More information about security consideration and how authentication works can be found in [official google documentation](https://developers.google.com/identity/protocols/OAuth2#installed).
+More information about security consideration and how authentication works can be found in [official Google documentation](https://developers.google.com/identity/protocols/OAuth2#installed).
 
 ## Configure your Play Games project
 Configuration according to Android article is presumed.
