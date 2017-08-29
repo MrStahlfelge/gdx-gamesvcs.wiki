@@ -56,7 +56,7 @@ Unlike implementing API clients for Gamejolt or Newgrounds, GpgsClient does not 
 
 However, I would not recommend to do so. Your game should call the interface method with a game service independant string constant for each event, leaderboard and achievement. Of course, your own constant will not work with the Play Games service. You can set a mapping for leaderboard and achievement ids:
 
- gsClient.setGpgsLeaderboardIdMapper(new IGameServiceIdMapper<String>() {
+    gsClient.setGpgsLeaderboardIdMapper(new IGameServiceIdMapper<String>() {
                 @Override
                 public StringmapToGsId(String independantId) {
                     // your mapping here
