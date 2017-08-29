@@ -54,19 +54,18 @@ Unlike implementing API clients for Gamejolt or Newgrounds, GpgsClient does not 
 
     gpgsClient.unlockAchievement("CgkIu46Sr-8fEAIQAw");
 
-However, I would not recommend to do so. Your game should call the interface method with a game service independant string constant for each event, leaderboard and achievement. Of course, your own constant will not work with the Play Games service. You can override the methods in your Android project to perform a mapping to the Play Games IDs:
+However, I would not recommend to do so. Your game should call the interface method with a game service independant string constant for each event, leaderboard and achievement. Of course, your own constant will not work with the Play Games service. You can set a mapping for leaderboard and achievement ids:
 
-        this.gpgsClient = new GpgsClient() {
-            @Override
-            public void showLeaderboards(String leaderBoardId) throws GameServiceException {
-                super.showLeaderboards(GpgsMappers.mapToGpgsLeaderboard(leaderBoardId));
-            }
+ gsClient.setGpgsLeaderboardIdMapper(new IGameServiceIdMapper<String>() {
+                @Override
+                public StringmapToGsId(String independantId) {
+                    // your mapping here
+                    return gpgsId;
+                }
+            })
+         .setGpgsAchievementIdMapper(...);
 
-            @Override
-            public boolean submitToLeaderboard(String leaderboardId, long score, String tag) {
-                return super.submitToLeaderboard(GpgsMappers.mapToGpgsLeaderboard(leaderboardId), score, tag);
-            }
-        }.initialize(this, false);
+For events, you can override submitEvent() when instantiating GpgsClient.
 
 See [sample app's Gpgs branch](https://github.com/MrStahlfelge/gdx-gamesvcs-app/tree/feature/gpgs) for a full example.
 
