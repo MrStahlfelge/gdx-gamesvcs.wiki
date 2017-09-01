@@ -68,6 +68,9 @@ GameJolt does not support dedicated events, but you can set global (user-indepen
 
 Also, you have to initialize the key manually the very first time because the update call does not work when the key is not already set. For doing so, there is a convinience method `GameJoltClient.initializeOrResetEventKey()` provided - but make sure not to call it in your published game!
 
+## Cloud save
+With v0.2, gdx-gamesvcs' GameJolt implementation supports GameJolt's cloud save feature.
+
 ## Working Example
 See the [demo app's GameJolt branch](https://github.com/MrStahlfelge/gdx-gamesvcs-app/tree/feature/gamejolt) for an example, and [try it on GameJolt](http://gamejolt.com/games/gdx-gamesvcs-gj/263351).
 
