@@ -33,7 +33,7 @@ Remarks:
 
 ## Versioning
 
-Current working versions: (none)
+Current working versions: 0.2.1-SNAPSHOT
 
 Current stable version: 0.2.0
 
