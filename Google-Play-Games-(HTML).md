@@ -4,7 +4,8 @@ Please see [Google Play Games](https://github.com/MrStahlfelge/gdx-gamesvcs/wiki
 
 Google Play Games is not only available for Android, it is possible to use it with a REST API. While GPGS is mainly used on Android, its usage outside the mobile world is not widespread. But by using GPGS in your HTML clients, you can give your users platform-independant cloud save, achievements and leaderboards experience. Not provided by this implementation, it is even possible to provide platform-independant multiplayer games (turn-based).
 
-**Please note that implementation is only available in the current WIP snapshot.**
+**Please note that implementation is only available in the current WIP snapshot. and not finished**
+See issue #17.
 
 ## Configure your Play Games project
 Configuration according to Android article is presumed.
