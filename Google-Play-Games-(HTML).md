@@ -1,1 +1,12 @@
-WIP
+Please see [Google Play Games](https://github.com/MrStahlfelge/gdx-gamesvcs/wiki/Google-Play-Games) wiki article for an overview. This article describes the differences to use GPGS in your HTML project. 
+
+## Overview
+
+Google Play Games is not only available for Android, it is possible to use it with a REST API. While GPGS is mainly used on Android, its usage outside the mobile world is not widespread. But by using GPGS in your HTML clients, you can give your users platform-independant cloud save, achievements and leaderboards experience. Not provided by this implementation, it is even possible to provide platform-independant multiplayer games (turn-based).
+
+**Please note that implementation is only available with release 0.2.1 and above.**
+
+## Configure your Play Games project
+Configuration according to Android article is presumed.
+
+For html-gpgs, it is needed to add a linked app of type "Webapp" in GPGS developer console. Google generates an oauth id and a secret client key. The secret client key is not needed for client-only access, but you have to whitelist domain names that are allowed to access the API with your client id.
