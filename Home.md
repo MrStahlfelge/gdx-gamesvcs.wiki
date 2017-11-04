@@ -10,6 +10,7 @@ This table gives you a quick overview which features the different game services
 | **Play Games**  | yes   | yes      | yes[3] | yes    | yes   |
 |  - Android      | yes   | yes      | yes[3] | yes    | yes   |
 |  - Desktop[5]   | yes   | yes      | yes[3] | no     | yes   |
+|  - HTML[5]      | | | | | |
 | **Game Circle** | yes   | yes      | yes[3] | no     | yes   |
 |  - Android      | yes   | yes      | yes[3] |        | yes   |
 | **Game Jolt**   | yes   | no       | yes[1] | yes[1] | yes   |
@@ -30,6 +31,8 @@ Remarks:
 [4] not accessible for analytics
 
 [5] not available before gdx-gamesvcs v0.2
+
+[6] current WIP, see issue #17.
 
 ## Versioning
 
