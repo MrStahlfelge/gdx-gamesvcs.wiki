@@ -10,3 +10,15 @@ Google Play Games is not only available for Android, it is possible to use it wi
 Configuration according to Android article is presumed.
 
 For html-gpgs, it is needed to add a linked app of type "Webapp" in GPGS developer console. Google generates an oauth id and a secret client key. The secret client key is not needed for client-only access, but you have to whitelist domain names that are allowed to access the API with your client id.
+
+## Usage in your libGDX project
+Include the implementation in your `build.gradle` for your HTML5 project:
+
+        compile "de.golfgl.gdxgamesvcs:gdx-gamesvcs-html-gpgs:$gamesvcsVersion"
+        compile "de.golfgl.gdxgamesvcs:gdx-gamesvcs-html-gpgs:$gamesvcsVersion:sources"
+
+Add Google's JS library to your webapp/index.html:
+
+       <script src="https://apis.google.com/js/api.js"></script>
+
+Now you can use `GpgsClient` in your `HTMLLauncher` class. First call `initialize()` to set your OAuth Client ID. [Example projects GPGS branch](https://github.com/MrStahlfelge/gdx-gamesvcs-app/tree/feature/gpgs) provides a working example.
