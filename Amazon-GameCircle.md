@@ -38,3 +38,13 @@ gdx-gamesvcs-amazongc implementation supports the usage of Whispersync, Amazon's
 
 ## Notes
 Please be aware that `gsClientConnected()` is called after a successful initialization of GameCircle, but `getPlayerDisplayName()` may still return `null` until the asynchronous response on the request for the player's data arrives. When this data is present, `gsClientConnected()` is called a second time.
+
+## Dynamic check if to use GameCircle or GPGS
+Check if your app was installed via Amazon App Store or runs on an Amazon device.
+
+        boolean isAmazonDevice = Build.MANUFACTURER.equalsIgnoreCase("amazon");
+        final Application application = getApplication();
+        String installerName = application.getPackageManager().getInstallerPackageName(application.getPackageName());
+        boolean fromAmazonStore = installerName != null && installerName.equalsIgnoreCase("com.amazon.venezia");
+
+[Source](https://stackoverflow.com/questions/19592927/is-it-possible-to-reliably-detect-at-runtime-which-store-installed-an-android-ap/19643816#19643816)
