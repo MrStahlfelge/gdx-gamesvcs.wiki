@@ -7,14 +7,14 @@ This table gives you a quick overview which features the different game services
 
 | Game service    | Ach.  | incr. A. | Leader | Events | Data  |
 | --------------- |:-----:|---------:|-------:| ------:|------:|
-| **Play Games**  | yes   | yes      | yes[3] | yes    | yes   |
+| **Play Games**  | yes   | yes      | yes[3] | yes    | yes[5]|
 |  - Android      | yes   | yes      | yes[3] | yes    | yes   |
-|  - Desktop[5]   | yes   | yes      | yes[3] | no     | yes   |
+|  - Desktop      | yes   | yes      | yes[3] | no     | yes   |
 |  - HTML[6]      | | | | | |
 | **Game Circle** | yes   | yes      | yes[3] | no     | yes   |
 |  - Android      | yes   | yes      | yes[3] |        | yes   |
 | **Game Jolt**   | yes   | no       | yes[1] | yes[1] | yes   |
-|  - Core         | yes   |          | yes[1] | yes[1] | yes[5]|
+|  - Core         | yes   |          | yes[1] | yes[1] | yes   |
 | **Kongregrate** | yes[2]| yes[2]   | yes    | yes[4] | no    |
 |  - HTML         | yes   | yes      | yes[2] | yes    |       |
 | **Newgrounds**  | yes   | no       | yes    | yes[1] | no    |
@@ -30,7 +30,7 @@ Remarks:
 
 [4] not accessible for analytics
 
-[5] not available before gdx-gamesvcs v0.2
+[5] Play Games data storages on Android is different than from other platforms. Therefore it is not possible to access game data saved in Android on Desktop and vice versa.
 
 [6] current WIP, see issue #17.
 
