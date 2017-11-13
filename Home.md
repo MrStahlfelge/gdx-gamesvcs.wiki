@@ -30,7 +30,7 @@ Remarks:
 
 [4] not accessible for analytics
 
-[5] Play Games data storage on Android differs from other platforms. Therefore it is not possible to access game data saved in Android on Desktop and vice versa.
+[5] Play Games data storage on Android differs from other platforms. Therefore it is not possible to share game data between platforms.
 
 [6] current WIP, see issue #17.
 
