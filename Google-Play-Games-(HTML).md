@@ -22,4 +22,4 @@ Add Google's JS library to your webapp/index.html:
 
        <script src="https://apis.google.com/js/api.js"></script>
 
-Now you can use `GpgsClient` in your `HTMLLauncher` class. First call `initialize()` to set your OAuth Client ID. [Example projects GPGS branch](https://github.com/MrStahlfelge/gdx-gamesvcs-app/tree/feature/gpgs) provides a working example.
+Now you can use `GpgsClient` in your `HTMLLauncher` class. First call `initialize()` to set your OAuth Client ID. [Example project's GPGS branch](https://github.com/MrStahlfelge/gdx-gamesvcs-app/tree/feature/gpgs) provides a working example.
