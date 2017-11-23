@@ -1,6 +1,6 @@
 [Google Play Games](https://developers.google.com/games/services/) is a games service primarily used on Android devices. It is a must-have for any Android-capable game.
 
-This article describes how to use GPGS in your Android project, see the GPGS (Desktop) article for information about the usage in your Desktop project.
+This article describes how to use GPGS in your Android project, see the GPGS (Desktop) and GPGS (HTML) articles for information about the usage on other platforms.
 
 ## Overview
 Google Play Games belongs to the Google Play services, so you have to get a Google Developer Account and upload your signed APK to the Play Store in order to set it up. It does only work with a correctly signed app then.
