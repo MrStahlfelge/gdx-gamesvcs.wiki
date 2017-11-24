@@ -71,3 +71,5 @@ See [sample app's Gpgs branch](https://github.com/MrStahlfelge/gdx-gamesvcs-app/
 
 ## Cloud save
 gdx-gamesvcs-gpgs implementation supports the usage of Google Play Games' powerful cloud save and sync feature. Just call `loadGameState()` and `saveGameState()`. Please note that you have to enable this feature both in Google's Developer Console and when calling the `initialize` method of `GpgsClient`.
+
+Please note that saved game states are not accessible from GPGS HTML and GPGS desktop. GPGS Android saves game state in snapshots that are only available on Android.
