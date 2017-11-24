@@ -40,6 +40,6 @@ Current working versions: 0.2.1-SNAPSHOT
 
 Current stable version: 0.2.0
 
-Versioning of this lib follow 0.version.patch
+Versioning of this lib follows 0.version.patch
 
 Version number is incremented if core behaviour or interface changes, patch version is incremented for bug fixes or minor enhancements that do not affect the usage of the lib.
