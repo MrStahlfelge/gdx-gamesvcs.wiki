@@ -23,3 +23,6 @@ Add Google's JS library to your webapp/index.html:
        <script src="https://apis.google.com/js/api.js"></script>
 
 Now you can use `GpgsClient` in your `HTMLLauncher` class. First call `initialize()` to set your OAuth Client ID. [Example project's GPGS branch](https://github.com/MrStahlfelge/gdx-gamesvcs-app/tree/feature/gpgs) provides a working example.
+
+## Cloud save
+If you use cloud save, please note that you do not pass in binary data. This is due to restrictions in libGDX' GWT backend. If you want to store binary data, use Base64Coder before saving and after loading your data. The implementation does not handle this for you automatically to preserve data interchangability with GPGS-desktop and for compatibility with future versions when GwtNet support binary data.
