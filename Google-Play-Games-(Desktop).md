@@ -34,7 +34,7 @@ Change your `DesktopLauncher` to use GpgsClient:
 Set up mapping according to Android GPGS documentation.
 
 ## Cloud save
-If you plan to access your saved game data from other platforms, please see the notes there.
+If you plan to access your saved game data from other platforms, make sure to read the notes on the corresponding article.
 
 ## What work is undone?
 desktop-gpgs does not support submitting events in current state.
