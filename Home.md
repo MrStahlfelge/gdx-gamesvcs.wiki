@@ -32,7 +32,7 @@ Remarks:
 
 [5] Play Games data storage on Android differs from other platforms. Therefore it is not possible to share game data between platforms.
 
-[6] current WIP, see issue #17.
+[6] not available before v0.2.1
 
 ## Versioning
 
