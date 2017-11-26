@@ -25,3 +25,6 @@ Now you can use `GpgsClient` in your `HTMLLauncher` class. First call `initializ
 
 ## Cloud save
 If you use cloud save, please note that due to restrictions in libGDX' GWT backend you may not pass in binary data. If you want to store binary data, this is possible by using `Base64Coder` before saving and after loading your data. The implementation does not handle this for you automatically to preserve data interchangability with GPGS-desktop and for compatibility with future versions when GwtNet supports binary data.
+
+## What work is undone?
+See [issues](https://github.com/MrStahlfelge/gdx-gamesvcs/issues?q=is%3Aopen+is%3Aissue+label%3Aplaygames+label%3Ahtml)
