@@ -36,9 +36,9 @@ Remarks:
 
 ## Versioning
 
-Current working versions: 0.2.1-SNAPSHOT
+Current working versions: -
 
-Current stable version: 0.2.0
+Current stable version: 0.2.1
 
 Versioning of this lib follows 0.version.patch
 
