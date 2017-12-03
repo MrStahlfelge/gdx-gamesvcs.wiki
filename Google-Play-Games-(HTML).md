@@ -7,7 +7,7 @@ Google Play Games is not only available for Android, it is possible to use it wi
 ## Configure your Play Games project
 Configuration according to Android article is presumed.
 
-For html-gpgs, it is needed to add a linked app of type "Webapp" in GPGS developer console. Google generates an oauth id and a secret client key. The secret client key is not needed for client-only access, but you have to whitelist domain names that are allowed to access the API with your client id.
+For html-gpgs, it is needed to add a linked app of type "Webapp" in GPGS developer console. Google generates an oauth id and a secret client key. The secret client key is not needed for client-only access, but you have to whitelist domain names that are allowed to access the API with your client id. This means: _If you release your game on a domain other people can upload to, they can access the Play Games API pretending to be you._ This is the case for example on GameJolt, while it is not on Kongregate (they give each game an own subdomain).
 
 ## Usage in your libGDX project
 Include the implementation in your `build.gradle` for your HTML5 project:
