@@ -18,9 +18,7 @@ Add the dependency to your Android project:
 
 You have to use at least gdx-gamesvcs v0.1.1.
 
-Add the following lines to your AndroidManifest.xml and insert the lines that are stated in Step 3 of [Amazon's documentation how to initialize GameCircle](https://developer.amazon.com/public/apis/engage/gamecircle/docs/initialize-android) (don't forget to replace YOUR_PACKAGE_NAME_HERE!). The other steps are not necessary, they are covered by the dependency you've already added.
-
-Place api_key.txt from GameCircle configuration in android/assets folder. **Please note:** Unfortunately, api_key.txt for your debug key is different from the one for your release certificate.
+Place api_key.txt from GameCircle configuration in android/assets folder. **Please note:** Unfortunately, api_key.txt for your debug key is different from the one for your release certificate. Deal with it.
 
 Change your `AndroidLauncher` to use the `GameCircleClient` and initialize it:
 
@@ -31,7 +29,9 @@ Change your `AndroidLauncher` to use the `GameCircleClient` and initialize it:
         game.gsClient = gameCircleClient;
         initialize(game, config);
 
-See [sample app's Amazon branch](https://github.com/MrStahlfelge/gdx-gamesvcs-app/tree/feature/amazongc) for a full example.
+Insert the lines that are stated in Step 3 of [Amazon's documentation how to initialize GameCircle](https://developer.amazon.com/public/apis/engage/gamecircle/docs/initialize-android) to your AndroidManifest.xml  (don't forget to replace YOUR_PACKAGE_NAME_HERE!). The other steps are not necessary, they are covered by the dependency you've already added.
+
+See [sample app's Amazon branch](https://github.com/MrStahlfelge/gdx-gamesvcs-app/tree/feature/amazongc) for a full example ([AndroidManifest example](https://github.com/MrStahlfelge/gdx-gamesvcs-app/blob/feature/amazongc/android/AndroidManifest.xml)).
 
 ## Cloud save
 gdx-gamesvcs-amazongc implementation supports the usage of Whispersync, Amazon's cloud storage and sync feature. Just call `loadGameState()` and `saveGameState()`. Please note that you have to enable this feature by calling `setWhisperSyncEnabled` before calling the `initialize` method of `GameCircleClient`.
