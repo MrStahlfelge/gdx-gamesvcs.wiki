@@ -29,7 +29,7 @@ Change your `AndroidLauncher` to use the `GameCircleClient` and initialize it:
         game.gsClient = gameCircleClient;
         initialize(game, config);
 
-Insert the lines that are stated in Step 3 of [Amazon's documentation how to initialize GameCircle](https://developer.amazon.com/public/apis/engage/gamecircle/docs/initialize-android) to your AndroidManifest.xml  (don't forget to replace YOUR_PACKAGE_NAME_HERE!). The other steps are not necessary, they are covered by the dependency you've already added.
+Insert the lines that are stated in Step 3 of [Amazon's documentation how to initialize GameCircle](https://developer.amazon.com/public/apis/engage/gamecircle/docs/initialize-android) to your AndroidManifest.xml  (don't forget to replace YOUR_PACKAGE_NAME_HERE!). The other steps are not necessary, they are covered by the dependency you've already added. (I noticed that even the documented changes to the AndroidManifest are not necessary, everything works well without the changes. If anyone knows what they are for, please enlighten me)
 
 See [sample app's Amazon branch](https://github.com/MrStahlfelge/gdx-gamesvcs-app/tree/feature/amazongc) for a full example ([AndroidManifest example](https://github.com/MrStahlfelge/gdx-gamesvcs-app/blob/feature/amazongc/android/AndroidManifest.xml)).
 
