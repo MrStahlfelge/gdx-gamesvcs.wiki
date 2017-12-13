@@ -28,6 +28,8 @@ Now you can use `KongClient` in your `HTMLLauncher` class. You don't need any sp
 
 Because Kongregate lets you define the statistic IDs yourself, you even don't need to define a mapping for calling `unlockAchievement()`, `submitToLeaderboard()` and `submitEvent()`.
 
+You can check if your game really runs on Kongregate before instantiating `KongClient`. You can do so by checking `Window.Location.getHostName().contains("konggames")`. This is not needed, but might be useful if you want to release the same build on different hosting sites.
+
 ## Notes on querying data
 While you can submit events and therefore these interesting data exists at Kongregate, they don't grant us developers a way to query it for analysis. Only stats for you to see are the ones on the (well-hidden) stat page you get when you add `/dashboard/game_statistics` to your game url.
 
