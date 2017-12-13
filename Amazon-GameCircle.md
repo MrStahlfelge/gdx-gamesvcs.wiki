@@ -37,7 +37,7 @@ See [sample app's Amazon branch](https://github.com/MrStahlfelge/gdx-gamesvcs-ap
 gdx-gamesvcs-amazongc implementation supports the usage of Whispersync, Amazon's cloud storage and sync feature. Just call `loadGameState()` and `saveGameState()`. Please note that you have to enable this feature by calling `setWhisperSyncEnabled` before calling the `initialize` method of `GameCircleClient`.
 
 ## Notes
-Please be aware that `gsClientConnected()` is called after a successful initialization of GameCircle, but `getPlayerDisplayName()` may still return `null` until the asynchronous response on the request for the player's data arrives. When this data is present, `gsClientConnected()` is called a second time.
+(Changed since v0.2.2) Please be aware that `gsClientConnected()` is called after a successful initialization of GameCircle, but `getPlayerDisplayName()` may still return `null` until the asynchronous response on the request for the player's data arrives. When this data is present, `gsClientConnected()` is called a second time.
 
 ## Dynamic check if to use GameCircle or GPGS
 Check if your app was installed via Amazon App Store or runs on an Amazon device.
