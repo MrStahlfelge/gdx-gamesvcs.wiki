@@ -4,8 +4,6 @@ Please see [Google Play Games](https://github.com/MrStahlfelge/gdx-gamesvcs/wiki
 
 Google Play Games is not only available for Android, it is possible to use it with a REST API. While GPGS is mainly used on Android, its usage outside the mobile world is not widespread. We are proud that gdx-gamesvcs provides a desktop implementation for using GPGS in your desktop clients, so you can give your user platform-independant cloud save, achievements and leaderboards experience. Not provided by this implementation, it is even possible to provide platform-independant multiplayer games.
 
-**Please note that implementation is only available with release 0.2.0 and above.**
-
 More information about security consideration and how authentication works can be found in [official Google documentation](https://developers.google.com/identity/protocols/OAuth2#installed).
 
 ## Configure your Play Games project
@@ -17,6 +15,8 @@ For desktop-gpgs, it is needed to add a linked app of type "Other platform" in G
 Add the dependency to your Desktop project:
 
     compile "de.golfgl.gdxgamesvcs:gdx-gamesvcs-desktop-gpgs:$gamesvcsVersion"
+
+Please note that the implementation is only available with release 0.2.0 and above.
 
 Place the secret client json file in your assets folder.
 
