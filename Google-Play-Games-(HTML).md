@@ -15,6 +15,8 @@ Include the implementation in your `build.gradle` for your HTML5 project:
         compile "de.golfgl.gdxgamesvcs:gdx-gamesvcs-html-gpgs:$gamesvcsVersion"
         compile "de.golfgl.gdxgamesvcs:gdx-gamesvcs-html-gpgs:$gamesvcsVersion:sources"
 
+Please note that the implementation is only available with release 0.2.1 and above.
+
 Add Google's JS library to your webapp/index.html:
 
        <script src="https://apis.google.com/js/api.js"></script>
