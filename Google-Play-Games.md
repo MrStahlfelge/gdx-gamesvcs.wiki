@@ -49,6 +49,11 @@ Don't forget to inform the gpgsClient about activity callbacks. Add the followin
         gpgsClient.onGpgsActivityResult(requestCode, resultCode, data);
     }
 
+## Explicit sign in and sign out
+For Google Play Games your game even must provide a sign in/out button to be considered Google Play Games Services-compatible.
+
+If and only if the user clicked this button, you should call `logIn()` and `logOut()`. These methods should only be called when the user manually requested an explicit log in/out. On the launch of your game, you must use `resumeSession()`.
+
 ## Set up mapping when submitting events, scores or unlocking achievements
 Unlike implementing API clients for Gamejolt or Newgrounds, GpgsClient does not need a specific setup for submitting events, scores and achievements to the service: You can just call the methods with the the Play Games IDs:
 
