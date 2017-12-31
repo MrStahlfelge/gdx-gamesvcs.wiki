@@ -8,6 +8,8 @@ Amazon GameCircle supports the following features:
 * Leaderboards
 * Cloud save
 
+Amazon discontinued the social features in December 2017. Therefore, Achievements and Leaderboard Scores are only viewable by the player. In my opinion, this step supersedes these features, so my advice is to use GameCircle only on Amazon's own devices, primarily for cloud save and to get the player's nickname.
+
 ## Configure your GameCircle project
 According to [Amazon's documentation](https://developer.amazon.com/public/apis/engage/gamecircle/docs/create-a-gamecircle-configuration).
 
