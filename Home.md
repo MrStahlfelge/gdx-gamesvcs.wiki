@@ -38,4 +38,6 @@ Remarks:
 
 Versioning of this lib follows 0.version.patch
 
+See the current and previous [released versions](https://github.com/MrStahlfelge/gdx-gamesvcs/releases).
+
 Version number is incremented if core behaviour or interface changes, patch version is incremented for bug fixes or minor enhancements that do not affect the usage of the lib.
