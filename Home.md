@@ -36,10 +36,6 @@ Remarks:
 
 ## Versioning
 
-Current working versions: -
-
-Current stable version: 0.2.1
-
 Versioning of this lib follows 0.version.patch
 
 Version number is incremented if core behaviour or interface changes, patch version is incremented for bug fixes or minor enhancements that do not affect the usage of the lib.
