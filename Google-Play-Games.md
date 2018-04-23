@@ -46,7 +46,8 @@ Don't forget to inform the gpgsClient about activity callbacks. Add the followin
 
     @Override
     protected void onActivityResult(int requestCode, int resultCode, Intent data) {
-        gpgsClient.onGpgsActivityResult(requestCode, resultCode, data);
+        if (gpgsClient != null)
+            gpgsClient.onGpgsActivityResult(requestCode, resultCode, data);
     }
 
 ## Explicit sign in and sign out
