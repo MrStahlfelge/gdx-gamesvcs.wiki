@@ -25,12 +25,15 @@ Add the dependency to your Android project:
 
 Note that this dependency declares dependency to play services libraries. You can override the version with Gradle project properties, if needed. (Warning: Current version is NOT compatible with the latest Play Services 11.6 and above because of [major changes Google made](https://android-developers.googleblog.com/2017/11/moving-past-googleapiclient_21.html).)
 
-Add the following lines to your AndroidManifest.xml and insert the following lines:
+Add the following lines to your AndroidManifest.xml:
 
-    <meta-data android:name="com.google.android.gms.games.APP_ID"
-        android:value="@string/app_id" />
-    <meta-data android:name="com.google.android.gms.version"
-       android:value="@integer/google_play_services_version"/>
+    <application ...>
+        <meta-data android:name="com.google.android.gms.games.APP_ID"
+            android:value="@string/app_id" />
+        <meta-data android:name="com.google.android.gms.version"
+          android:value="@integer/google_play_services_version"/>
+        ....
+     </application>
 
 Of course then you need to add your App ID from the Developer Console in your res/value/strings.xml:
 
