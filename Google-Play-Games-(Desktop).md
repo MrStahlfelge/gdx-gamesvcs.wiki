@@ -9,7 +9,13 @@ More information about security consideration and how authentication works can b
 ## Configure your Play Games project
 Configuration according to Android article is presumed.
 
-For desktop-gpgs, it is needed to add a linked app of type "Other platform" in GPGS developer console. Google generates an oauth id and a secret client key, downloadable as a json file.
+For desktop-gpgs, it is needed to add a linked app of type **"Other platform"** in GPGS developer console. Google generates an oauth id and a secret client key, downloadable as a json file.
+
+Changing credentials :
+
+* If for some reasons you want to change credentials (id, application type, etc.), you need to remove the old token file which is by default located at **%USER_HOME/.store/%APP_NAME/StoredCredential**. 
+* If not you will get an error during first connection : `Token has been expired or revoked`  and you will be unable to connect.
+* If your game is already published, you will need to change your **%APP_NAME** to avoid conflicts with player's old token file.
 
 ## Usage in your libGDX project
 Add the dependency to your Desktop project:
