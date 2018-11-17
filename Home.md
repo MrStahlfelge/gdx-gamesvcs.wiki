@@ -10,15 +10,13 @@ This table gives you a quick overview which features the different game services
 | **Play Games**  | yes   | yes      | yes[3] | yes    | yes[5]|
 |  - Android      | yes   | yes      | yes[3] | yes    | yes   |
 |  - Desktop      | yes   | yes      | yes[3] | no     | yes   |
-|  - HTML[6]      | yes[2]| yes[2]   | yes[2] | yes    | yes   |
+|  - HTML         | yes[2]| yes[2]   | yes[2] | yes    | yes   |
 | **Game Circle** | yes   | yes      | yes[3] | no     | yes   |
 |  - Android      | yes   | yes      | yes[3] |        | yes   |
 | **Game Jolt**   | yes   | no       | yes[1] | yes[1] | yes   |
 |  - Core         | yes   |          | yes[1] | yes[1] | yes   |
 | **Kongregrate** | yes[2]| yes[2]   | yes    | yes[4] | no    |
 |  - HTML         | yes   | yes      | yes[2] | yes    |       |
-| **Newgrounds**  | yes   | no       | yes    | yes[1] | no    |
-|  - HTML         | yes   |          | yes    | yes[1] |       |
 
 Remarks:
 
@@ -31,8 +29,6 @@ Remarks:
 [4] not accessible for analytics
 
 [5] Play Games data storage on Android differs from other platforms. Therefore it is not possible to share game data between platforms.
-
-[6] not available before v0.2.1
 
 ## Versioning
 
