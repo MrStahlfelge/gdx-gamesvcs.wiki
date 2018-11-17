@@ -8,7 +8,7 @@ Newgrounds API supports the following features:
 * Leaderboards (called Scoreboards)
 * Events
 
-**Please note that at least for me the Newgrounds.io service is unreliable and often returns a "You have made too many calls" response.** I'm interested in your experiences.
+**Please note that the API was removed for v 0.2.4. Newgrounds.io service is unreliable and often returns a "You have made too many calls" response.**
 
 Also, the high score API does not work correctly (as of June 2017): Higher scores are always overwritten with lower scores.
 
