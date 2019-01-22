@@ -23,7 +23,7 @@ Add the dependency to your Android project:
 
     compile "de.golfgl.gdxgamesvcs:gdx-gamesvcs-android-gpgs:$gamesvcsVersion"
 
-Note that this dependency declares dependency to play services libraries. You can override the version with Gradle project properties, if needed. (Warning: Current version is NOT compatible with the latest Play Services 11.6 and above because of [major changes Google made](https://android-developers.googleblog.com/2017/11/moving-past-googleapiclient_21.html).)
+Note that this dependency declares dependency to play services libraries. You can override the version with Gradle project properties, if needed.
 
 Add the following lines to your AndroidManifest.xml:
 
