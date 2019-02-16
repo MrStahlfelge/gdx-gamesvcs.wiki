@@ -11,6 +11,8 @@ This table gives you a quick overview which features the different game services
 |  - Android      | yes   | yes      | yes[3] | yes    | yes   |
 |  - Desktop      | yes   | yes      | yes[3] | no     | yes   |
 |  - HTML         | yes[2]| yes[2]   | yes[2] | yes    | yes   |
+| **Game Center** | yes   | yes      | yes[3] | no     | yes   |
+|  - RoboVM       | yes   | yes      | yes[2] |        | tbd   |
 | **Game Circle** | yes   | yes      | yes[3] | no     | yes   |
 |  - Android      | yes   | yes      | yes[3] |        | yes   |
 | **Game Jolt**   | yes   | no       | yes[1] | yes[1] | yes   |
