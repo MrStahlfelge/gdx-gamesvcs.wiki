@@ -19,8 +19,6 @@ Add the dependency to your iOS RoboVM project:
 
 You have to use at least gdx-gamesvcs v1.0.0.
 
-Place api_key.txt from GameCircle configuration in android/assets folder. **Please note:** Unfortunately, api_key.txt for your debug key is different from the one for your release certificate. Deal with it.
-
 Add GameKit and, if you use Cloud Save, CloudKit to your used features in `robovm.xml`.
 
     <frameworks>
