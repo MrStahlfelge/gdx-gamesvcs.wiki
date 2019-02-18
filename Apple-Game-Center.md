@@ -39,3 +39,6 @@ Change your `IOSLauncher` to use the `GameCenterClient` and initialize it. It is
 
 ## Notes
 Please be aware that Game Center's log in/log out flow is different than on other platforms: A log out is not possible, you should not show such a button (check with `isFeatureSupported()` if log out is possible).
+
+Cloud save
+The implementation supports the usage of the iCloud save and sync feature. Just call `loadGameState()` and `saveGameState()`. Please note that you have to enable "iCloud Documents" for this to work, otherwise calling this method will log debug error code 27.
