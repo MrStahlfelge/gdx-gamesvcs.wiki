@@ -28,13 +28,13 @@ Add GameKit and, if you use Cloud Save, CloudKit to your used features in `robov
 
 Change your `IOSLauncher` to use the `GameCenterClient` and initialize it. It is important to initialize it not before your game's `create()` method is called, because the needed `UIViewController` is not available before:
 
-        GdxGame game = new GdxGameSvcsApp() {
+        GdxGameSvcsApp game = new GdxGameSvcsApp() {
             @Override
             public void create() {
                 gsClient = new GameCenterClient(((IOSApplication) Gdx.app).getUIViewController());
                 super.create();
             }
-        }
+        };
         return new IOSApplication(game, config);
 
 ## Notes
