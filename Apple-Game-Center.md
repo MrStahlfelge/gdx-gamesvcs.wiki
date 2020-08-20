@@ -37,6 +37,8 @@ Change your `IOSLauncher` to use the `GameCenterClient` and initialize it. It is
         };
         return new IOSApplication(game, config);
 
+There's no `initialize()` method provided, any further initialization is not necessary.
+
 ## Notes
 Please be aware that Game Center's log in/log out flow is different than on other platforms: A log out is not possible, you should not show such a button. Check with `isFeatureSupported()` if log out is possible.
 
