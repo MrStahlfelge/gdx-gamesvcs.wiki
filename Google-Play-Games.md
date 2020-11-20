@@ -45,14 +45,6 @@ Change your `AndroidLauncher` to use the `GpgsClient` and initialize it:
         game.gsClient = new GpgsClient().initialize(this, false);
         initialize(game, config);
 
-Don't forget to inform the gpgsClient about activity callbacks. Add the following to your `AndroidLauncher`:
-
-    @Override
-    protected void onActivityResult(int requestCode, int resultCode, Intent data) {
-        if (gpgsClient != null)
-            gpgsClient.onGpgsActivityResult(requestCode, resultCode, data);
-    }
-
 ## Explicit sign in and sign out
 For Google Play Games your game even must provide a sign in/out button to be considered Google Play Games Services-compatible.
 
