@@ -15,7 +15,7 @@ See App Store Connect
 ## Usage in your libGDX project
 Add the dependency to your iOS RoboVM project:
 
-     implementation "de.golfgl.gdxgamesvcs:gdx-gamesvcs-ios-gamecenter:$gamsvcsVersion"
+     implementation "de.golfgl.gdxgamesvcs:gdx-gamesvcs-ios-gamecenter:$gamesvcsVersion"
 
 You have to use at least gdx-gamesvcs v1.0.0.
 
